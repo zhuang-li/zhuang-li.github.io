@@ -32,6 +32,9 @@ I am dedicated to developing trustworthy NLP systems and welcome collaboration i
 
 <div class="news-block" role="region" aria-label="News" markdown="1">
 
+- **12/2026**:
+  Elected to the Executive Committee of the Australasian Language Technology Association (ALTA) for the 2027–2028 term.
+
 - **10/2026**:
   I was recognised as an EMNLP 2026 Outstanding Senior Area Chair and selected for AJCAI 2026 New Faculty Highlights.
 

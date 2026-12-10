@@ -11,6 +11,10 @@ redirect_from:
 
 ## Academic Service
 
+### Association Leadership
+
+- **Executive Committee Member (incoming)**: Australasian Language Technology Association (ALTA), 2027–2028
+
 ### Chairing
 
 - **Senior Area Chair**: EMNLP 2026 (Outstanding Senior Area Chair Award)
