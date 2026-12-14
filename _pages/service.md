@@ -29,6 +29,8 @@ redirect_from:
 ### Local Service
 
 - **Seminar Organizer**: School of Computing Technologies, RMIT University
+- **Program Transformation Team Member**: Bachelor of Data Science (BP340), School of Computing Technologies, RMIT University, 2026.
+  Reviewed how assessments aligned with program learning outcomes and how the curriculum addressed AI capabilities.
 
 ### Reviewing
 
