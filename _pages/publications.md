@@ -9,13 +9,15 @@ My name is highlighted as **Z Li**. Symbols: ✦ first or co-first author; ‡ s
 
 ## Refereed Conference Papers
 
+For Findings papers, the CORE label shows the [ICORE 2026 ranking](https://portal.core.edu.au/conf-ranks/?source=ICORE2026) of the associated conference.
+
 ### 2026
 
 1. S Li, S Ma, D Kilov, S Y Guyot, **Z Li**, S Lazar. "[NoRA: Evaluating Grounded Reasonableness in Visual First-person Normative Action Reasoning](https://openreview.net/forum?id=KOCSWLuBCV)." NeurIPS 2026, Evaluations & Datasets Track. [CORE A*]
 
 2. Y Zhang, X Zhang, F Li, C Teng, J-M Yang, D Ji, **Z Li**. "[Perceive-Then-Adjudicate: A Multi-Agent Framework for Resolving Knowledge-Evidence Conflicts in LLM Fact-Checking](https://aclanthology.org/2026.findings-emnlp.1445/)." Findings of EMNLP 2026. [CORE A*] ‡
 
-3. J Cong, E He, **Z Li**, L Shen, N Wu, Y Peng, X Li, A Song. "[LatentRiskBench: Measuring State-Dependent Risks in Enterprise Agents](https://aclanthology.org/2026.emnlp-industry.247/)." EMNLP 2026, Industry Track. [CORE A*]
+3. J Cong, E He, **Z Li**, L Shen, N Wu, Y Peng, X Li, A Song. "[LatentRiskBench: Measuring State-Dependent Risks in Enterprise Agents](https://aclanthology.org/2026.emnlp-industry.247/)." EMNLP 2026, Industry Track.
 
 4. L Zheng, X Zhang, S He, F Li, C Teng, J-M Yang, D Ji, **Z Li**. "[Are Emotion and Rhetoric Neurons in LLM? Neuron Recognition and Adaptive Masking for Emotion-Rhetoric Prediction Steering](https://aclanthology.org/2026.acl-long.193/)." ACL 2026 (Oral). [CORE A*] ‡
 
@@ -45,7 +47,7 @@ My name is highlighted as **Z Li**. Symbols: ✦ first or co-first author; ‡ s
 
 8. S Purkayastha, **Z Li**, A Lauscher, L Qu, I Gurevych. "[LazyReview: A Dataset for Uncovering Lazy Thinking in NLP Peer Reviews](https://aclanthology.org/2025.acl-long.165/)." ACL 2025. [CORE A*]
 
-9. V T Pham, **Z Li**, L Qu, G Haffari. "[CultureInstruct: Curating Multi-Cultural Instructions at Scale](https://aclanthology.org/2025.naacl-long.465/)." NAACL 2025. [CORE A*]
+9. V T Pham, **Z Li**, L Qu, G Haffari. "[CultureInstruct: Curating Multi-Cultural Instructions at Scale](https://aclanthology.org/2025.naacl-long.465/)." NAACL 2025. [CORE A]
 
 10. S Huang, W MacLean, X Kang, Q Xu, **Z Li**, X Yuan, G Haffari, L Qu. "[NAP²: A Benchmark for Naturalness and Privacy-Preserving Text Rewriting by Learning from Human](https://aclanthology.org/2025.findings-emnlp.476/)." Findings of EMNLP 2025. [CORE A*]
 
@@ -59,7 +61,7 @@ My name is highlighted as **Z Li**. Symbols: ✦ first or co-first author; ‡ s
 
 4. M D Vu, H Wang, **Z Li**, J Chen, S Zhao, Z Xing, C Chen. "[GPTVoiceTasker: Advancing Multi-step Mobile Task Efficiency Through Dynamic Interface Exploration and Learning](https://doi.org/10.1145/3654777.3676356)." UIST 2024. [CORE A*]
 
-5. H Zhan, **Z Li**, X Kang, T Feng, Y Hua, L Qu, Y Ying, M R Chandra. "[RENOVI: A Benchmark Towards Remediating Norm Violations in Socio-Cultural Conversations](https://aclanthology.org/2024.findings-naacl.196/)." Findings of NAACL 2024. [CORE A*]
+5. H Zhan, **Z Li**, X Kang, T Feng, Y Hua, L Qu, Y Ying, M R Chandra. "[RENOVI: A Benchmark Towards Remediating Norm Violations in Socio-Cultural Conversations](https://aclanthology.org/2024.findings-naacl.196/)." Findings of NAACL 2024. [CORE A]
 
 6. **Z Li**, L Haroutunian, R Tumuluri, P Cohen, G Haffari. "[Improving Cross-Domain Low-Resource Text Generation through LLM Post-Editing: A Programmer-Interpreter Approach](https://aclanthology.org/2024.findings-eacl.24/)." Findings of EACL 2024. [CORE A] ✦
 
@@ -75,7 +77,7 @@ My name is highlighted as **Z Li**. Symbols: ✦ first or co-first author; ‡ s
 
 2. **Z Li**, Y Chai, T Y Zhuo, L Qu, G Haffari, F Li, D Ji, Q H Tran. "[FACTUAL: A Benchmark for Faithful and Consistent Textual Scene Graph Parsing](https://aclanthology.org/2023.findings-acl.398/)." Findings of ACL 2023. [CORE A*] ✦
 
-3. T Hu, **Z Li**, X Jin, L Qu, X Zhang. "[TMID: A Comprehensive Real-world Dataset for Trademark Infringement Detection in E-Commerce](https://aclanthology.org/2023.emnlp-industry.18/)." EMNLP 2023, Industry Track. [CORE A*] ✦
+3. T Hu, **Z Li**, X Jin, L Qu, X Zhang. "[TMID: A Comprehensive Real-world Dataset for Trademark Infringement Detection in E-Commerce](https://aclanthology.org/2023.emnlp-industry.18/)." EMNLP 2023, Industry Track. ✦
 
 4. M D Vu, H Wang, **Z Li**, G Haffari, Z Xing, C Chen. "[Voicify your UI: Towards Android App Control with Voice Commands](https://doi.org/10.1145/3581998)." PACM IMWUT 7(1), 2023. [CORE A*] ✦
 
