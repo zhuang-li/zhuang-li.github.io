@@ -11,7 +11,7 @@ redirect_from:
 
 ## Association Leadership
 
-- **Executive Committee Member (incoming)**: Australasian Language Technology Association (ALTA), 2027–2028
+- **Executive Committee Member**: Australasian Language Technology Association (ALTA), 2027–2028
 
 ## Chairing
 
