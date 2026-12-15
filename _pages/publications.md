@@ -11,15 +11,21 @@ My name is highlighted as **Z Li**. Symbols: ✦ first or co-first author; ‡ s
 
 ### 2026
 
-1. L Zheng, X Zhang, S He, F Li, C Teng, J Yang, D Ji, **Z Li**. "[Are Emotion and Rhetoric Neurons in LLM? Neuron Recognition and Adaptive Masking for Emotion-Rhetoric Prediction Steering](https://aclanthology.org/2026.acl-long.193/)." ACL 2026 (Oral). [CORE A*] ‡
+1. S Li, S Ma, D Kilov, S Y Guyot, **Z Li**, S Lazar. "[NoRA: Evaluating Grounded Reasonableness in Visual First-person Normative Action Reasoning](https://openreview.net/forum?id=KOCSWLuBCV)." NeurIPS 2026, Evaluations & Datasets Track. [CORE A*]
 
-2. M-V Nguyen, F Shiri, **Z Li**, K Verspoor. "[How Robust Are Large Language Models for Clinical Numeracy? An Empirical Study on Numerical Reasoning Abilities in Clinical Contexts](https://aclanthology.org/2026.findings-acl.901/)." Findings of ACL 2026. [CORE A*]
+2. Y Zhang, X Zhang, F Li, C Teng, J-M Yang, D Ji, **Z Li**. "[Perceive-Then-Adjudicate: A Multi-Agent Framework for Resolving Knowledge-Evidence Conflicts in LLM Fact-Checking](https://aclanthology.org/2026.findings-emnlp.1445/)." Findings of EMNLP 2026. [CORE A*] ‡
 
-3. V T Pham, L Qu, **Z Li**, G Haffari. "[Distributional Alignment for Large Language Models under Domain Shift](https://aclanthology.org/2026.findings-acl.1026/)." Findings of ACL 2026. [CORE A*]
+3. J Cong, E He, **Z Li**, L Shen, N Wu, Y Peng, X Li, A Song. "[LatentRiskBench: Measuring State-Dependent Risks in Enterprise Agents](https://aclanthology.org/2026.emnlp-industry.247/)." EMNLP 2026, Industry Track. [CORE A*]
 
-4. S Ma, **Z Li**, J A Taylor. "[Landsat30-AU: A Vision-Language Dataset for Australian Landsat Imagery](https://doi.org/10.1609/aaai.v40i10.37724)." AAAI 2026. [CORE A*]
+4. L Zheng, X Zhang, S He, F Li, C Teng, J-M Yang, D Ji, **Z Li**. "[Are Emotion and Rhetoric Neurons in LLM? Neuron Recognition and Adaptive Masking for Emotion-Rhetoric Prediction Steering](https://aclanthology.org/2026.acl-long.193/)." ACL 2026 (Oral). [CORE A*] ‡
 
-5. A Q Tang, X Zhang, M N Dinh, **Z Li**. "[ARQUSUMM: Argument-aware Quantitative Summarization of Online Conversations](https://doi.org/10.1609/aaai.v40i39.40605)." AAAI 2026. [CORE A*]
+5. M-V Nguyen, F Shiri, **Z Li**, K Verspoor. "[How Robust Are Large Language Models for Clinical Numeracy? An Empirical Study on Numerical Reasoning Abilities in Clinical Contexts](https://aclanthology.org/2026.findings-acl.901/)." Findings of ACL 2026. [CORE A*]
+
+6. V T Pham, L Qu, **Z Li**, G Haffari. "[Distributional Alignment for Large Language Models under Domain Shift](https://aclanthology.org/2026.findings-acl.1026/)." Findings of ACL 2026. [CORE A*]
+
+7. S Ma, **Z Li**, J A Taylor. "[Landsat30-AU: A Vision-Language Dataset for Australian Landsat Imagery](https://doi.org/10.1609/aaai.v40i10.37724)." AAAI 2026. [CORE A*]
+
+8. A Q Tang, X Zhang, M N Dinh, **Z Li**. "[ARQUSUMM: Argument-aware Quantitative Summarization of Online Conversations](https://doi.org/10.1609/aaai.v40i39.40605)." AAAI 2026. [CORE A*]
 
 ### 2025
 
@@ -109,23 +115,27 @@ My name is highlighted as **Z Li**. Symbols: ✦ first or co-first author; ‡ s
 
 ## Refereed Journal Articles
 
-1. A Joshi, R Dabre, D Kanojia, **Z Li**, H Zhan, G Haffari, D Dippold. "[Natural Language Processing for Dialects of a Language: A Survey](https://doi.org/10.1145/3712060)." ACM Computing Surveys, 2025.
+1. Z Liang, Z Zeng, S Liu, **Z Li**, G Chen, D Gašević, L Sha. "[Active Learning for Sequential Labeling in the Endangered Yanyuwa Language: An Empirical Study](https://doi.org/10.1145/3872095)." ACM Transactions on Asian and Low-Resource Language Information Processing, 2026 (accepted manuscript).
 
-2. S Qu, W Wang, X Zhou, H Zhan, **Z Li**, L Qu, L Luo, Y-F Li, G Haffari. "[Scalable Frame-based Construction of Sociocultural Norm Bases for Socially Aware Dialogues](https://doi.org/10.1145/3697838)." ACM Transactions on Multimedia Computing, Communications, and Applications, 2025.
+2. A Joshi, R Dabre, D Kanojia, **Z Li**, H Zhan, G Haffari, D Dippold. "[Natural Language Processing for Dialects of a Language: A Survey](https://doi.org/10.1145/3712060)." ACM Computing Surveys, 2025.
 
-3. X Kang, L Qu, L-K Soon, **Z Li**, A Trakic. "[Automating IRAC Analysis in Malaysian Contract Law using a Semi-Structured Knowledge Base](https://doi.org/10.1007/s10506-025-09467-5)." Artificial Intelligence and Law, 2025.
+3. S Qu, W Wang, X Zhou, H Zhan, **Z Li**, L Qu, L Luo, Y-F Li, G Haffari. "[Scalable Frame-based Construction of Sociocultural Norm Bases for Socially Aware Dialogues](https://doi.org/10.1145/3697838)." ACM Transactions on Multimedia Computing, Communications, and Applications, 2025.
+
+4. X Kang, L Qu, L-K Soon, **Z Li**, A Trakic. "[Automating IRAC Analysis in Malaysian Contract Law using a Semi-Structured Knowledge Base](https://doi.org/10.1007/s10506-025-09467-5)." Artificial Intelligence and Law, 2025.
 
 ---
 
 ## Preprints and Manuscripts under Review
 
-1. S Ma, **Z Li**, S Li, X Xu, R Zhu, T Boston, J A Taylor. "[EO-Gym: A Multimodal, Interactive Environment for Earth Observation Agents](https://arxiv.org/abs/2605.01250)." arXiv preprint, 2026.
+1. V T Pham, T-T Vu, **Z Li**, L Qu, G Haffari. "[Anticipating Social Consequences with Distributional World Models](https://arxiv.org/abs/2610.30657)." arXiv:2610.30657, 2026.
 
-2. Y Hua, L Qu, **Z Li**, H Xue, F D Salim, G Haffari. "[RIDE: Enhancing Large Language Model Alignment through Restyled In-Context Learning Demonstration Exemplars](https://arxiv.org/abs/2502.11681)." arXiv:2502.11681, 2025.
+2. S Ma, **Z Li**, S Li, X Xu, R Zhu, T Boston, J A Taylor. "[EO-Gym: A Multimodal, Interactive Environment for Earth Observation Agents](https://arxiv.org/abs/2605.01250)." arXiv:2605.01250, 2026.
 
-3. Y Hua, **Z Li**, L Luo, K A Satriadi, T Feng, H Zhan, L Qu, S Sharma. "[SADAS: A Dialogue Assistant System towards Remediating Norm Violations in Bilingual Socio-Cultural Conversations](https://arxiv.org/abs/2402.01736)." arXiv:2402.01736, 2024.
+3. Y Hua, L Qu, **Z Li**, H Xue, F D Salim, G Haffari. "[RIDE: Enhancing Large Language Model Alignment through Restyled In-Context Learning Demonstration Exemplars](https://arxiv.org/abs/2502.11681)." arXiv:2502.11681, 2025.
 
-4. A Lozhkov, R Li, L B Allal, F Cassano, J Lamy-Poirier, N Tazi, A Tang, et al. (including **Z Li**). "[StarCoder 2 and The Stack v2: The Next Generation](https://arxiv.org/abs/2402.19173)." arXiv:2402.19173, 2024.
+4. Y Hua, **Z Li**, L Luo, K A Satriadi, T Feng, H Zhan, L Qu, S Sharma. "[SADAS: A Dialogue Assistant System towards Remediating Norm Violations in Bilingual Socio-Cultural Conversations](https://arxiv.org/abs/2402.01736)." arXiv:2402.01736, 2024.
+
+5. A Lozhkov, R Li, L B Allal, F Cassano, J Lamy-Poirier, N Tazi, A Tang, et al. (including **Z Li**). "[StarCoder 2 and The Stack v2: The Next Generation](https://arxiv.org/abs/2402.19173)." arXiv:2402.19173, 2024.
 
 ---
 
