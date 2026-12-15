@@ -76,7 +76,7 @@ My supervision is centred on **Trustworthy LLMs**, **Domain-grounded AI**, and *
 
 ## Academic Service
 
-- Executive Committee Member (incoming), Australasian Language Technology Association (ALTA), 2027–2028
+- Executive Committee Member, Australasian Language Technology Association (ALTA), 2027–2028
 - Senior Area Chair, EMNLP 2026
 - Area Chair, NeurIPS 2026, ACL Rolling Review, and NLPCC 2026
 - Program Chair, PersonaLLM Workshop at NeurIPS 2025; Publication Chair, ALTA Workshop 2026; Shared Task Organizer, ALTA 2024
