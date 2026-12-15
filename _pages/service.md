@@ -48,7 +48,7 @@ redirect_from:
 
 - **[SCAR](https://github.com/zhuang-li/SCAR)**
   ACL 2025 data selection method and toolkit for efficient instruction tuning of LLMs. SCAR ranks instruction-response pairs by style consistency; in reported benchmarks, selecting as little as 0.7% of the full dataset can match or surpass full-data fine-tuning.
-  [Repository](https://github.com/zhuang-li/SCAR) · [Paper](https://arxiv.org/abs/2406.10882)
+  [Repository](https://github.com/zhuang-li/SCAR) · [![PyPI downloads](https://img.shields.io/pepy/dt/scar-tool?label=PyPI%20downloads)](https://pypi.org/project/scar-tool/) · [Paper](https://arxiv.org/abs/2406.10882)
 
 ---
 
