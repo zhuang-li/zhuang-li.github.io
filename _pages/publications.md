@@ -115,7 +115,7 @@ My name is highlighted as **Z Li**. Symbols: ✦ first or co-first author; ‡ s
 
 ## Refereed Journal Articles
 
-1. Z Liang, Z Zeng, S Liu, **Z Li**, G Chen, D Gašević, L Sha. "[Active Learning for Sequential Labeling in the Endangered Yanyuwa Language: An Empirical Study](https://doi.org/10.1145/3872095)." ACM Transactions on Asian and Low-Resource Language Information Processing, 2026 (accepted manuscript).
+1. Z Liang, Z Zeng, S Liu, **Z Li**, G Chen, D Gašević, L Sha. "[Active Learning for Sequential Labeling in the Endangered Yanyuwa Language: An Empirical Study](https://doi.org/10.1145/3872095)." ACM Transactions on Asian and Low-Resource Language Information Processing, 2026.
 
 2. A Joshi, R Dabre, D Kanojia, **Z Li**, H Zhan, G Haffari, D Dippold. "[Natural Language Processing for Dialects of a Language: A Survey](https://doi.org/10.1145/3712060)." ACM Computing Surveys, 2025.
 
