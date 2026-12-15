@@ -9,32 +9,30 @@ redirect_from:
 
 {% include base_path %}
 
-## Academic Service
-
-### Association Leadership
+## Association Leadership
 
 - **Executive Committee Member (incoming)**: Australasian Language Technology Association (ALTA), 2027–2028
 
-### Chairing
+## Chairing
 
 - **Senior Area Chair**: EMNLP 2026 (Outstanding Senior Area Chair Award)
 - **Area Chair**: NeurIPS 2026, ACL Rolling Review 2025–2026, NLPCC 2026
 
-### Conference and Workshop Organization
+## Conference and Workshop Organization
 
 - **Program Chair**: PersonaLLM Workshop at NeurIPS 2025
 - **Publication Chair**: Australasian Language Technology Association (ALTA) Workshop 2026
 - **Shared Task Organizer**: ALTA 2024 Shared Task, Detecting AI-Generated Sentences in Human–AI Hybrid Articles
 
-### Local Service
+## Local Service
 
 - **Seminar Organizer**: School of Computing Technologies, RMIT University
 - **Program Transformation Team Member**: Bachelor of Data Science (BP340), School of Computing Technologies, RMIT University, 2026.
   Reviewed how assessments aligned with program learning outcomes and how the curriculum addressed AI capabilities.
 
-### Reviewing
+## Reviewing
 
-- ACL, EMNLP, NAACL, EACL, ICLR, NeurIPS, AAAI, IJCAI, and related NLP/AI venues
+- ACL, EMNLP, NAACL, EACL, TACL, ICLR, NeurIPS, AAAI, IJCAI, and related NLP/AI venues
 
 ---
 
