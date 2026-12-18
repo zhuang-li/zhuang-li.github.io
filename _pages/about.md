@@ -33,6 +33,9 @@ I am dedicated to developing trustworthy NLP systems and welcome collaboration i
 <div class="news-block" role="region" aria-label="News" markdown="1">
 
 - **12/2026**:
+  Serving as an Area Chair for ICML 2027.
+
+- **12/2026**:
   Elected to the Executive Committee of the Australasian Language Technology Association (ALTA) for the 2027–2028 term.
 
 - **10/2026**:
